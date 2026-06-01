@@ -17,3 +17,11 @@ Before running the script, make sure you have Python installed, along with the r
 2. Install the required Python packages by running:
 ```bash
    pip install -r requirements.txt
+
+# Line 98: Change to your actual platform login page
+   URL_LOGIN = "[https://exemplo.plataforma.edu/login](https://exemplo.plataforma.edu/login)" 
+   
+   # Line 114: Adjust the query parameters URL pattern
+   url_consulta = f"[https://exemplo.plataforma.edu/consulta?id=](https://exemplo.plataforma.edu/consulta?id=){codigo}"
+
+python main.py
